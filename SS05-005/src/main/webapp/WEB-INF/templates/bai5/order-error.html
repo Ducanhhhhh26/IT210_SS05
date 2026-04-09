@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layout/main-layout}">
+<head>
+    <meta charset="UTF-8">
+    <title>Lỗi Đặt món</title>
+</head>
+<body>
+    <main layout:fragment="content">
+        <div style="max-width: 500px; margin: 0 auto; padding: 20px; border: 1px solid #d9534f; border-radius: 8px; background-color: #f9f2f2; text-align: center;">
+            <h2 style="color: #d9534f;">Đã xảy ra lỗi!</h2>
+            <p style="font-size: 16px; margin: 15px 0;" th:text="${error != null ? error : 'Món ăn không tồn tại hoặc có lỗi xảy ra.'}">Món ăn không tồn tại hoặc có lỗi xảy ra.</p>
+            <a href="/bai5/order" th:href="@{/bai5/order}" style="display: inline-block; padding: 10px 20px; background-color: #d9534f; color: white; text-decoration: none; border-radius: 4px; margin-top: 10px;">Quay lại</a>
+        </div>
+    </main>
+</body>
+</html>

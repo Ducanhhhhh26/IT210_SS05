@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">Hệ Thống Quản Lý Món Ăn</title>
+    <!-- Các CSS/JS dùng chung được khai báo ở đây -->
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background-color: #f8f9fa; padding: 20px; text-align: center; border-bottom: 2px solid #dee2e6; }
+        footer { background-color: #343a40; color: white; padding: 15px; text-align: center; position: fixed; bottom: 0; width: 100%; }
+        main { padding: 20px; margin-bottom: 60px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header dùng chung cho mọi trang -->
+    <header>
+        <h1>🍽️ Logo Nhà Hàng</h1>
+        <nav>
+            <a href="/dishes">Danh sch mn ƒn</a>
+            <a href="/dishes/new">Thm mn ƒn</a>
+            <a href="/bai5/order">Đặt món nhanh</a>
+        </nav>
+    </header>
+
+    <!-- Nội dung thay đổi sẽ được nhúng vào đây nhờ layout:fragment -->
+    <main layout:fragment="content">
+        <!-- Vùng này sẽ bị ghi đè bởi trang con (ví dụ: dish-list.html hoặc edit-dish.html) -->
+        <p>Nội dung mặc định nếu trang con không xác định fragment "content".</p>
+    </main>
+
+    <!-- Footer dùng chung cho mọi trang -->
+    <footer>
+        <p>Thông tin liên hệ: 123 Đường Ẩm Thực, Quận 1, TP.HCM | Hotline: 1900-1234</p>
+        <p>&copy; 2026 Bản quyền thuộc về Nhà Hàng</p>
+    </footer>
+
+</body>
+</html>
